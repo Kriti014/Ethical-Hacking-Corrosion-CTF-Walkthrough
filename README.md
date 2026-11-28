@@ -1,4 +1,4 @@
-# Ethical Hacking — Corrosion CTF Walkthrough
+# Ethical Hacking Corrosion CTF Walkthrough
 
 This repository documents an authorised, lab-based ethical hacking exercise against the **Corrosion** vulnerable machine. It follows the full attack lifecycle: network discovery, service enumeration, web-content discovery, credential recovery, authenticated exploitation, lateral movement, password cracking, privilege escalation, and remediation recommendations.
 
